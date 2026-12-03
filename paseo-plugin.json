@@ -1,1 +1,7 @@
-{"id":"goal-control","requirements":{"paseo":">=0.15.0"}}
+{
+  "id": "goal-control",
+  "requirements": {
+    "paseo": ">=0.15.0"
+  },
+  "description": "在 Paseo 会话中查看、设置和管理 Codex 目标，支持编辑、暂停、继续和删除。"
+}
